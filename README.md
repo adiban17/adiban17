@@ -7,12 +7,12 @@
 <h2 id="about-me"><img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;<em><strong>About me</strong></em></h2>
 <p>I am a final year engineering student who is very interested in tech. My forte lies in Python, Data Science, Machine Learning, Deep Learning and Generative AI. I love to take on challenges and build cool, innovative and impactful products.</p>
 <ul>
-<li><strong>I am interested in training ML models, automation and backend development.</strong></li>
+<li><strong>I am interested in training ML models, reading AI research papers, automation and backend development.</strong></li>
 </ul>
 <ul>
 <li>🌱 I’m currently learning …
 <ul>
-<li>FastAPIs</li>
+<li>Vision Language Models</li>
 <li>LLM Evals</li>
 </ul>
 </li>
